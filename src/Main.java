@@ -58,9 +58,9 @@ public class Main {
     }
 
     private static void inicializarTecnicos() {
-        repositorioTecnicos.agregar(new Tecnico("TEC-01", "Carlos Mendoza", "Hardware y Microsoldadura"));
-        repositorioTecnicos.agregar(new Tecnico("TEC-02", "Ana Rojas", "Dispositivos Móviles y Pantallas"));
-        repositorioTecnicos.agregar(new Tecnico("TEC-03", "Luis Pérez", "Sistemas Operativos y Laptops"));
+        repositorioTecnicos.agregar(new Tecnico("TEC-01", "Luis Gonzalez", "Hardware y Microsoldadura"));
+        repositorioTecnicos.agregar(new Tecnico("TEC-02", "Víctor Rodrigues", "Dispositivos Móviles y Pantallas"));
+        repositorioTecnicos.agregar(new Tecnico("TEC-03", "Luis Moreno", "Sistemas Operativos y Laptops"));
     }
 
     private static void mostrarMenu() {
