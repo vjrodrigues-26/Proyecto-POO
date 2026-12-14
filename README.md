@@ -16,7 +16,7 @@ Aplicación de consola desarrollada en Java que modela y gestiona el ciclo de vi
 Extraer el .zip en la carpeta IdeaProjects de tu computadora, abrir el IntelliJ y correr el Main.java.
 
 En caso de no querer usar el IntelliJ, podrás ejecutarlo con las siguientes instrucciones siempre y cuando tengas OpenJDK 22.0.2 o superiores instalado en la computadora.
-Desde la terminal, ubicado en la carpeta raíz del proyecto (donde se encuentra `src/`):
+Desde la terminal, ubicado en la carpeta raíz del proyecto (donde se encuentra `src`):
 
 1. **Compilar el proyecto:**
    ```bash
